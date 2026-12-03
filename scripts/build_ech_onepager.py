@@ -27,11 +27,11 @@ def build():
     story += packet_title(
         "What is Entropy Compatible Hiring?",
         "Structured tools for observing operational behavior in hiring and internal contribution mapping.",
-        "OEI SOFTWARE | VERSION 0.1.3 BETA",
+        "RESEARCH PROTOTYPE | VERSION 0.1.3 BETA",
     )
     story += [
         packet_callout(
-            "A separate Windows desktop product",
+            "A Windows desktop research prototype",
             "Entropy Compatible Hiring (ECH) uses ten OEI-derived, role-agnostic archetypes and structured interview instruments. It helps teams observe how candidates respond to the operational conditions of their company, and provides a distinct module for exploring potential contributions among existing employees.",
         ),
         Spacer(1, 5),
@@ -39,7 +39,7 @@ def build():
         packet_card_grid([[
             packet_card(
                 "Candidate hiring",
-                "Choose an archetype, add company context, review and approve an applied exercise, then record supporting, contrary, or insufficient behavioral evidence. The report supports role-specific evaluation; it does not make a hiring decision.",
+                "Choose an archetype, add company context, review and approve an applied exercise, then record supporting, contrary, or insufficient behavioral evidence. The report provides evidence for human review during role-specific evaluation.",
             ),
             packet_card(
                 "Existing Employee Contribution Mapping",
@@ -55,12 +55,12 @@ def build():
         Spacer(1, 5),
         packet_callout(
             "Clear assessment boundaries",
-            "ECH records operational-behavior evidence relevant to specific OEI archetypes. It does not determine overall candidate quality or replace assessment of skills, experience, technical competence, references, or broader hiring fit. Employee contribution results are exploratory hypotheses, not performance ratings or permanent labels; validate a recommended archetype through a bounded work exercise.",
+            "ECH records operational behavior relevant to specific OEI archetypes. Skills, experience, technical competence, references, and broader hiring fit require separate evaluation. A bounded work exercise can test an employee contribution hypothesis.",
             background=colors.HexColor("#5b7a92"),
         ),
         Spacer(1, 6),
-        Paragraph("Version 0.1.3 BETA | $950-$1,450 USD one-time purchase | No subscription", styles["PacketCardHead"]),
-        p("Beta limitations: session data is not durable and clears when the application closes or a case concludes. AI-assisted exercise generation requires a customer-supplied OpenAI API key. Participant experiences are local pop-out windows, not remotely hosted links.", "PacketSmall"),
+        Paragraph("Prototype limitations", styles["PacketCardHead"]),
+        p("Session data clears when the application closes or a case concludes. AI-assisted exercise generation requires a user-supplied OpenAI API key. Participant views open in local windows. See the <link href='https://operationalentropy.com/entropy-compatible-hiring/' color='#39576b'>prototype and release notes</link>.", "PacketSmall"),
     ]
     packet_doc_for(output, title="What is Entropy Compatible Hiring?").build(story)
     print(output)

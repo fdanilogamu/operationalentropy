@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <base href="/">
   <title>Entropy Compatible Hiring | Operational Entropy</title>
-  <meta name="description" content="Structured hiring instruments and existing-employee contribution mapping for observing behaviors that can reduce operational entropy.">
+  <meta name="description" content="A research prototype for structured hiring exercises and existing-employee contribution mapping.">
   <link rel="canonical" href="https://operationalentropy.com/entropy-compatible-hiring/">
-  <link rel="stylesheet" href="/styles.css?v=operational-entropy-navigation">
+  <link rel="stylesheet" href="/styles.css?v=operational-entropy-final">
   <link rel="icon" type="image/png" href="/images/operational-entropy-mark.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Operational Entropy">
   <meta property="og:url" content="https://operationalentropy.com/entropy-compatible-hiring/">
   <meta property="og:title" content="Entropy Compatible Hiring | Operational Entropy">
-  <meta property="og:description" content="Structured hiring instruments and existing-employee contribution mapping for observing behaviors that can reduce operational entropy.">
+  <meta property="og:description" content="A research prototype for structured hiring exercises and existing-employee contribution mapping.">
   <meta property="og:image" content="https://operationalentropy.com/images/homepage-operating-system-hero.webp">
   <meta property="og:image:alt" content="A tabletop supported by a network of planks, tape, and string">
   <meta name="twitter:card" content="summary_large_image">
@@ -151,8 +151,6 @@
       </div>
     </section>
 
-
-
     <section class="ech-faq"><div class="container ech-faq-wrap"><h2>Questions about ECH?</h2><p>Read answers about the product, archetypes, candidate evaluation, and existing-employee contribution mapping on the <a href="/faq/#entropy-compatible-hiring">methodology FAQ</a>.</p></div></section>
 
     <section class="ech-release-notes" aria-labelledby="release-notes-heading">
@@ -201,7 +199,7 @@
             </ul>
 
             <h3>Installation</h3>
-            <p>Install the v0.1.3 package over the previous beta. Existing beta releases do not update automatically.</p>
+            <p>Version 0.1.3 was designed to install over the previous beta. The beta builds did not update automatically.</p>
           </div>
         </details>
 
@@ -253,7 +251,7 @@
             <ul>
               <li>Distributed as a single Windows installer EXE.</li>
               <li>Runs a private, loopback-only application service.</li>
-              <li>Customers don’t need Node.js, repository files, or supporting folders.</li>
+              <li>The desktop builds did not require a separate Node.js installation or a source checkout.</li>
               <li>Candidate material opens in a separate candidate-safe window.</li>
               <li>The recommended Beta workflow remains to screen-share only the candidate-safe window during a video call.</li>
             </ul>
@@ -261,7 +259,7 @@
             <h3>AI and API keys</h3>
             <ul>
               <li>No shared API key is embedded in the application.</li>
-              <li>Customers can provide their own OpenAI API key.</li>
+              <li>The prototype accepted a user-supplied OpenAI API key.</li>
               <li>Keys remain session-only and aren’t intentionally written to disk.</li>
               <li>Company context is sent to OpenAI only when AI-assisted generation is used.</li>
               <li>The methodology, required exercise conditions, evidence categories, and interpretation rules remain deterministic and packet-defined.</li>
@@ -271,10 +269,10 @@
             <h3>Beta limitations</h3>
             <ul>
               <li>Candidate links aren’t remotely hosted or independently shareable.</li>
-              <li>Candidate delivery currently relies on screen-sharing the candidate-safe window.</li>
+              <li>This version used screen sharing to present the candidate-safe window.</li>
               <li>Interview cases and candidate sessions aren’t persistently stored after the application closes.</li>
-              <li>Updates aren’t automatic. A new installer is required for each release.</li>
-              <li>The installer isn’t commercially code-signed, so Windows may display a SmartScreen or unknown-publisher warning.</li>
+              <li>Updates aren’t automatic. The beta builds used separate installers.</li>
+              <li>The installer was unsigned, so Windows may display a SmartScreen or unknown-publisher warning.</li>
               <li>Deterministic fallback exercises remain below the intended AI-assisted quality and are clearly labeled.</li>
               <li>Windows is the only packaged platform in this release.</li>
             </ul>
@@ -321,7 +319,7 @@
             <ul>
               <li>Distributed as a single Windows installer EXE.</li>
               <li>Runs a private, loopback-only application service.</li>
-              <li>Customers don’t need Node.js, repository files, or supporting folders.</li>
+              <li>The desktop builds did not require a separate Node.js installation or a source checkout.</li>
               <li>Candidate material opens in a separate candidate-safe window.</li>
               <li>The recommended Beta workflow is to screen-share only the candidate-safe window during a video call.</li>
             </ul>
@@ -329,7 +327,7 @@
             <h3>AI and API keys</h3>
             <ul>
               <li>No shared API key is embedded in the application.</li>
-              <li>Customers can provide their own OpenAI API key.</li>
+              <li>The prototype accepted a user-supplied OpenAI API key.</li>
               <li>Keys remain session-only and aren’t intentionally written to disk.</li>
               <li>Company context is sent to OpenAI only when AI-assisted generation is used.</li>
               <li>The methodology, evidence categories, and interpretation rules remain deterministic and packet-defined.</li>
@@ -338,9 +336,9 @@
             <h3>Beta limitations</h3>
             <ul>
               <li>Candidate links aren’t remotely hosted or independently shareable yet.</li>
-              <li>Candidate delivery currently relies on screen-sharing the candidate-safe window.</li>
+              <li>This version used screen sharing to present the candidate-safe window.</li>
               <li>Interview cases and candidate sessions aren’t persistently stored after the application closes.</li>
-              <li>The installer isn’t commercially code-signed, so Windows may display a SmartScreen warning.</li>
+              <li>The installer was unsigned, so Windows may display a SmartScreen warning.</li>
               <li>Deterministic fallback exercises are below the intended AI-assisted quality and are clearly labeled.</li>
               <li>Windows is the only packaged platform in this release.</li>
             </ul>
@@ -356,7 +354,7 @@
       <div class="container ech-limitations-wrap">
         <div class="ech-section-number">BETA SOFTWARE · ECH BETA V0.1.3</div>
         <h2 id="known-limitations-heading">Known limitations</h2>
-        <p>Entropy-Compatible Hiring is ready for controlled beta use, with the following current limitations:</p>
+        <p>These limitations were documented for the v0.1.3 research prototype.</p>
         <dl class="ech-limitations-list">
           <div><dt>Participant experiences aren't remotely hosted.</dt><dd>Candidate and employee experiences open in local pop-out windows during facilitated video calls.</dd></div>
           <div><dt>Remote control may be unavailable.</dt><dd>The employee workflow recommends Zoom remote control, which depends on organization settings, permissions, devices, and call conditions.</dd></div>
@@ -365,7 +363,7 @@
           <div><dt>Session data isn't durable.</dt><dd>Hiring cases, employee reflections, manager observations, and validation sessions clear when the application closes or the relevant case concludes.</dd></div>
           <div><dt>AI assistance supports OpenAI only.</dt><dd>AI-assisted generation requires a user-supplied OpenAI API key.</dd></div>
           <div><dt>Fallback exercises are below intended quality.</dt><dd>Without a working API key, the app uses a clearly labeled deterministic template.</dd></div>
-          <div><dt>Updates aren't automatic.</dt><dd>A new installer is required for each release.</dd></div>
+          <div><dt>Updates aren't automatic.</dt><dd>The beta builds used separate installers.</dd></div>
           <div><dt>Windows may show a publisher warning.</dt><dd>Windows may identify an unsigned installer as coming from an unfamiliar publisher.</dd></div>
           <div><dt>Results aren't employment decisions.</dt><dd>ECH does not replace evaluation of performance, skills, experience, technical competence, or broader hiring fit.</dd></div>
         </dl>

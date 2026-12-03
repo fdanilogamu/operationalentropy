@@ -14,7 +14,8 @@
 
 Retired commercial routes use a static refresh and a fallback link. Keep them
 out of the sitemap. GitHub Pages excludes repository-only materials via
-`_config.yml`, including the original PDFs.
+`_config.yml`, including the retired pricing brochure and diagnosis intake checklist.
+The Information Packet links to the four public reference PDFs in `info/`.
 
 When adding a public page, use root-relative links, canonical and sharing
 metadata, and a sitemap entry.

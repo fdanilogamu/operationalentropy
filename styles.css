@@ -2332,3 +2332,36 @@ header .site-nav {
   .profile-hero .hero-visual { min-height: 0; }
   .profile-hero .hero-visual img { width: 100%; }
 }
+
+/* Keep editorial pages compact where the original hero has no illustration. */
+.hero.hero-text {
+  display: block;
+  min-height: 0;
+  padding-block: clamp(2rem, 4vw, 3.5rem);
+}
+
+.hero.hero-editorial {
+  min-height: 0;
+  padding-block: clamp(2rem, 4vw, 3.5rem);
+}
+
+.hero-editorial .site-navigation-visual { min-height: 0; }
+.hero-text .hero-content > :last-child,
+.hero-editorial .hero-content > :last-child { margin-bottom: 0; }
+
+body:has(.site-nav):not(.ech-page) > main > section {
+  padding-block: clamp(2.25rem, 4vw, 3.75rem);
+}
+
+body:has(.site-nav) > footer { margin-top: clamp(2rem, 4vw, 4rem); }
+
+.site-nav .nav-links a {
+  display: inline-block;
+  padding-block: 0.35rem;
+}
+
+@media (max-width: 768px) {
+  header .site-nav { row-gap: 0.35rem; }
+  .site-nav .nav-links { row-gap: 0.1rem; }
+  .site-nav .nav-links a { font-size: 0.875rem; }
+}

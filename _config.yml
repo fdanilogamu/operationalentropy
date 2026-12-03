@@ -4,7 +4,7 @@ exclude:
   - SITE-STRUCTURE.md
   - data
   - docs
-  - info
+  - "info/OEI Services and Pricing.pdf"
   - ops/billing/billing.css
   - ops/billing/billing.js
   - ops/propagation

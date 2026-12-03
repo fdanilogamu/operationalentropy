@@ -10,7 +10,7 @@ from reportlab.platypus import Image, Paragraph, SimpleDocTemplate, Spacer, Tabl
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "info" / "What is the OEI Institute.pdf"
-LOGO = ROOT / "images" / "oei-institute-logo.png"
+LOGO = ROOT / "images" / "operational-entropy-wordmark.png"
 
 INK = colors.HexColor("#18232b")
 BLUE = colors.HexColor("#5b7a92")
@@ -45,7 +45,7 @@ def on_page(canvas, doc):
     canvas.line(doc.leftMargin, 0.42 * inch, width - doc.rightMargin, 0.42 * inch)
     canvas.setFont("Helvetica", 7.5)
     canvas.setFillColor(MUTED)
-    canvas.drawString(doc.leftMargin, 0.25 * inch, "OEI Institute | Operational Forensics for Growing Teams")
+    canvas.drawString(doc.leftMargin, 0.25 * inch, "Operational Entropy  |  fletcher@operationalentropy.com")
     canvas.drawRightString(width - doc.rightMargin, 0.25 * inch, "operationalentropy.com")
     canvas.restoreState()
 
@@ -58,11 +58,12 @@ def build():
     doc = SimpleDocTemplate(
         str(OUTPUT), pagesize=letter, rightMargin=0.58 * inch,
         leftMargin=0.58 * inch, topMargin=0.42 * inch, bottomMargin=0.62 * inch,
-        title="What is the OEI Institute?", author="OEI Institute",
+        title="History of the Operational Entropy Institute", author="Fletcher Galeano",
+        subject="Historical background to the Operational Entropy Index",
     )
-    logo = Image(str(LOGO), width=1.72 * inch, height=0.52 * inch)
+    logo = Image(str(LOGO), width=2.0 * inch, height=(2.0 / 3) * inch)
     header = Table(
-        [[logo, [Paragraph("GOVERNING INSTITUTION", styles["kicker"]), Paragraph("Operational Forensics for Growing Teams", styles["micro"])]]],
+        [[logo, [Paragraph("HISTORICAL NOTE", styles["kicker"]), Paragraph("Fletcher Galeano", styles["micro"])]]],
         colWidths=[2.0 * inch, 4.86 * inch],
     )
     header.setStyle(TableStyle([
@@ -77,16 +78,16 @@ def build():
 
     story = [header, Spacer(1, 0.18 * inch)]
     story += [
-        Paragraph("What is the OEI Institute?", styles["title"]),
-        Paragraph("The institution that governs the Operational Entropy Index methodology.", styles["subtitle"]),
+        Paragraph("History of the Operational Entropy Institute", styles["title"]),
+        Paragraph("The original institutional home of the Operational Entropy Index methodology.", styles["subtitle"]),
         Paragraph(
-            "The OEI Institute maintains the methodology's canon, definitions, evidence and practice standards, and its deliberate evolution. It supports consistent application through practitioner capability, documentation, structured workflows, diagnostic tools, and software.",
+            "The Institute established the methodology's canon, definitions, and standards for evidence and practice. Its work included role competencies, documentation, workflows, and diagnostic tools for repeatable application.",
             styles["body"],
         ),
     ]
 
     identity = Table([[Paragraph(
-        "<b>OEI Institute</b> is the governing institution. &nbsp;&nbsp; <b>Operational Entropy Index (OEI)</b> is the methodology it governs.",
+        "Fletcher Galeano developed the <b>Operational Entropy Index (OEI)</b> to investigate how operational strain develops as organizations grow.",
         ParagraphStyle("Identity", fontName="Helvetica", fontSize=9.2, leading=13, textColor=WHITE),
     )]], colWidths=[6.86 * inch])
     identity.setStyle(TableStyle([
@@ -97,12 +98,12 @@ def build():
         ("TOPPADDING", (0, 0), (-1, -1), 10),
         ("BOTTOMPADDING", (0, 0), (-1, -1), 10),
     ]))
-    story += [identity, Spacer(1, 0.1 * inch), Paragraph("What the Institute does", styles["section"])]
+    story += [identity, Spacer(1, 0.1 * inch), Paragraph("What the Institute developed", styles["section"])]
 
     cards = Table([[ 
-        card("Governs the method", "Maintains the established OEI canon, methodological definitions, and standards for evidence and practice."),
-        card("Develops capability", "Builds practitioner development, competency assessment, and certification pathways under Institute governance."),
-        card("Supports application", "Maintains documentation, workflows, tools, and software that support repeatable use of OEI."),
+        card("Methodology", "Established the OEI canon, methodological definitions, and standards for evidence and practice."),
+        card("Competencies", "Defined separate Researcher and Practitioner competencies and assessment methods."),
+        card("Supporting tools", "Developed documentation, workflows, tools, and software that support repeatable use of OEI."),
     ]], colWidths=[2.22 * inch, 2.22 * inch, 2.22 * inch])
     cards.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (-1, -1), PAPER),
@@ -118,32 +119,12 @@ def build():
     story += [Paragraph(
         "<b>The five OEI pillars:</b> Founder Dependency; Knowledge Logistics; Workflow Velocity; Tool Discipline; Handoff Integrity",
         styles["pillars"],
-    ), Paragraph("How organizations work with OEI", styles["section"])]
-
-    routes = Table([[
-        [Paragraph("Build internal capability", styles["cardhead"]), Paragraph("Company-Sponsored training prepares two different people, one Researcher and one Practitioner.", styles["cardbody"])],
-        [Paragraph("Work with practitioners", styles["cardhead"]), Paragraph("Independent Consultants serve their own clients. OEI Native Practitioners deliver for the Institute.", styles["cardbody"])],
-    ]], colWidths=[3.43 * inch, 3.43 * inch])
-    routes.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, -1), PALE),
-        ("BOX", (0, 0), (-1, -1), 0.6, LINE),
-        ("INNERGRID", (0, 0), (-1, -1), 0.6, LINE),
-        ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("LEFTPADDING", (0, 0), (-1, -1), 11),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 11),
-        ("TOPPADDING", (0, 0), (-1, -1), 10),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 10),
-    ]))
-    story += [routes, Spacer(1, 0.09 * inch)]
+    )]
 
     story += [Paragraph(
-        'OEI has two roles. Researchers prepare traceable evidence. Practitioners interpret it and lead diagnosis and recommendations. '
-        'Company-Sponsored trains two people for $10,000. Independent Consultant trains one person for both roles for $12,000. '
-        'OEI Native qualifies a Practitioner for Institute delivery for $15,000. Each pathway is 60% upfront for non-refundable '
-        'training and assessment. Passing earns certification and authorization. The 40% balance is due only after passing. '
-        'The first renewal year is waived. Annual renewal is $500 per internally employed Company-Sponsored Practitioner, '
-        '$600 for Independent Consultants, and $750 for OEI Native Practitioners. Researchers have no renewal fee. '
-        'Full terms: <link href="https://operationalentropy.com/practitioner-development/" color="#5b7a92">operationalentropy.com/practitioner-development/</link>.',
+        'Researchers prepare traceable evidence. Practitioners interpret it and develop diagnoses and recommendations. '
+        'Read the <link href="https://operationalentropy.com/about/history/" color="#39576b">history of OEI</link> '
+        'and the <link href="https://operationalentropy.com/roles-required-for-application/" color="#39576b">role descriptions</link>.',
         styles["pathways"],
     )]
 
