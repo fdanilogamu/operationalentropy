@@ -2260,15 +2260,27 @@ header .site-nav {
 }
 
 .site-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  flex: 0 0 auto;
-  font-weight: 700;
+  display: block;
+  width: min(15rem, 100%);
+  flex: 0 1 auto;
   border: 0;
 }
 
-.site-brand img { flex: 0 0 auto; }
+.site-brand img,
+.site-footer-brand img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.site-footer .site-footer-brand {
+  display: block;
+  width: min(16rem, 100%);
+  margin-bottom: 0.75rem;
+  border: 0;
+  border-radius: 4px;
+  background: var(--bg-primary);
+}
 
 .site-nav .nav-links {
   flex: 0 1 auto;
