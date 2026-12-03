@@ -1544,7 +1544,7 @@ footer {
 .ech-checkout { position: relative; z-index: 1; isolation: isolate; color: var(--text-primary); background: white; }
 .ech-checkout h3 { font-size: 1.5rem; margin-top: 1rem; }
 .ech-checkout .ech-version, .ech-checkout-note { color: var(--text-light); font-size: .86rem; }
-.ech-checkout-note { margin: 1.25rem 0 0; text-align: center; }
+.ech-checkout .ech-checkout-note { color: var(--text-secondary); margin: 1.25rem 0 0; text-align: center; }
 .ech-license-notice { margin: 1.5rem 0; padding: 1rem 1.1rem; border: 1px solid var(--border); border-left: 3px solid var(--primary); background: var(--bg-secondary); }
 .ech-license-notice strong { color: var(--text-primary); font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; }
 .ech-license-notice p { margin: .45rem 0 0; color: var(--text-secondary); font-size: .85rem; line-height: 1.6; }
@@ -2287,7 +2287,7 @@ header .site-nav {
   position: absolute;
   inset: 0;
   background: white;
-  mask: url("/images/operational-entropy-stacked.png") center / 100% 100% no-repeat;
+  mask: url("/images/operational-entropy-stacked-480.webp") center / 100% 100% no-repeat;
   clip-path: inset(79% 0 0);
   pointer-events: none;
 }

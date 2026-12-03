@@ -5,24 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <base href="/">
   <title>Entropy Compatible Hiring | Operational Entropy</title>
-  <meta name="description" content="A research prototype for structured hiring exercises and existing-employee contribution mapping.">
+  <meta name="description" content="A Windows desktop research prototype for structured hiring exercises and existing-employee contribution mapping. Version 0.1.3 beta is available as a one-time license.">
   <link rel="canonical" href="https://operationalentropy.com/entropy-compatible-hiring/">
-  <link rel="stylesheet" href="/styles.css?v=operational-entropy-final">
-  <link rel="icon" type="image/png" href="/images/operational-entropy-mark.png">
+  <link rel="stylesheet" href="/styles.css?v=operational-entropy-web-assets">
+  <link rel="icon" type="image/png" href="/images/operational-entropy-mark-64.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Operational Entropy">
   <meta property="og:url" content="https://operationalentropy.com/entropy-compatible-hiring/">
   <meta property="og:title" content="Entropy Compatible Hiring | Operational Entropy">
-  <meta property="og:description" content="A research prototype for structured hiring exercises and existing-employee contribution mapping.">
+  <meta property="og:description" content="A Windows desktop research prototype for structured hiring exercises and existing-employee contribution mapping. Version 0.1.3 beta is available as a one-time license.">
   <meta property="og:image" content="https://operationalentropy.com/images/homepage-operating-system-hero.webp">
   <meta property="og:image:alt" content="A tabletop supported by a network of planks, tape, and string">
   <meta name="twitter:card" content="summary_large_image">
+  <script defer src="https://www.paypal.com/sdk/js?client-id=BAAXckc63wUG-r5ymuduYZAKWCbo9166AmJ1VaEW7T_jqfQnWoN8JGH9DFh39xBGGrsOpRO0ApiiSFjKF4&amp;components=hosted-buttons&amp;disable-funding=venmo&amp;currency=USD"></script>
 </head>
 <body class="ech-page">
   <header>
     <nav class="site-nav" aria-label="Main navigation">
       <a class="site-brand" href="/">
-        <img src="/images/operational-entropy-wordmark.png" alt="Operational Entropy" width="2172" height="724">
+        <img src="/images/operational-entropy-wordmark-480.webp" alt="Operational Entropy" width="480" height="160" fetchpriority="high">
       </a>
       <ul class="nav-links">
           <li><a href="/">Home</a></li>
@@ -43,6 +44,7 @@
           <p class="ech-lede">Structured interviews for observing how candidates respond to your company’s operational conditions.</p>
           <p>Use structured hiring instruments for candidates or map potential entropy-reducing contributions among existing employees.</p>
           <div class="cta-group">
+            <a href="/entropy-compatible-hiring/#purchase" class="btn-primary">Purchase ECH</a>
             <a href="/faq/#entropy-compatible-hiring" class="btn-secondary">Read the FAQ</a>
             <a href="/entropy-compatible-hiring/#known-limitations" class="btn-secondary">Review known limitations</a>
           </div>
@@ -55,6 +57,7 @@
             <div><dt>INSTRUMENTS</dt><dd>10 OEI-derived archetypes</dd></div>
             <div><dt>MODULES</dt><dd>Candidate hiring + existing employee mapping</dd></div>
             <div><dt>METHODOLOGY</dt><dd>Role-agnostic behavioral observation</dd></div>
+            <div><dt>PRICE</dt><dd>$950 or $1,450 USD, one-time purchase</dd></div>
           </dl>
         </aside>
       </div>
@@ -147,6 +150,30 @@
             <span class="ech-carousel-count" aria-hidden="true"><b>01</b> / 06</span>
             <button type="button" class="ech-carousel-button ech-carousel-next" data-carousel-next aria-label="Next workflow slide">Next slide →</button>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="purchase" class="ech-purchase" aria-labelledby="ech-purchase-title">
+      <div class="container ech-purchase-grid">
+        <div>
+          <h2 id="ech-purchase-title">Purchase Entropy Compatible Hiring</h2>
+          <p>Version 0.1.3 BETA for Windows. Both options are one-time licenses.</p>
+          <ul class="ech-checklist">
+            <li><strong>$950 USD</strong> for the current beta as-is.</li>
+            <li><strong>$1,450 USD</strong> for the current beta and access to future ECH updates and improvements.</li>
+          </ul>
+          <p>The software is sent to the email address provided at checkout.</p>
+        </div>
+        <div class="ech-checkout">
+          <h3>PayPal checkout</h3>
+          <div class="ech-license-notice">
+            <strong>License terms</strong>
+            <p>The license grants use of Entropy Compatible Hiring to the purchasing company or individual. Redistribution, resale, and sharing the software with others are prohibited.</p>
+          </div>
+          <div id="paypal-container-2BMZZCPY3Q676"></div>
+          <a href="https://www.paypal.com/ncp/payment/2BMZZCPY3Q676" class="btn-secondary">Open PayPal checkout</a>
+          <p class="ech-checkout-note">PayPal currently lists the beta under its original v0.1.0 title. This page documents the v0.1.3 beta.</p>
         </div>
       </div>
     </section>
@@ -422,11 +449,20 @@
       restart();
     })();
   </script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const container = document.getElementById('paypal-container-2BMZZCPY3Q676');
+      if (!window.paypal?.HostedButtons) return;
+      paypal.HostedButtons({ hostedButtonId: '2BMZZCPY3Q676' })
+        .render('#paypal-container-2BMZZCPY3Q676')
+        .catch(() => container.replaceChildren());
+    });
+  </script>
   <footer>
     <div class="footer-content site-footer">
       <div class="footer-section">
         <a class="site-footer-brand" href="/">
-          <img src="/images/operational-entropy-stacked.png" alt="Operational Entropy" width="2172" height="724" loading="lazy">
+          <img src="/images/operational-entropy-stacked-480.webp" alt="Operational Entropy" width="480" height="160" loading="lazy">
         </a>
         <p class="site-footer-name">Fletcher Galeano</p>
       </div>
