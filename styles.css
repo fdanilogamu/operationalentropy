@@ -2275,12 +2275,31 @@ header .site-nav {
 
 .site-footer .site-footer-brand {
   display: block;
-  width: min(16rem, 100%);
+  position: relative;
+  width: min(15rem, 100%);
   margin-bottom: 0.75rem;
   border: 0;
-  border-radius: 4px;
-  background: var(--bg-primary);
 }
+
+/* Use a light ink for the stacked artwork's lettering on the dark footer. */
+.site-footer-brand::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: white;
+  mask: url("/images/operational-entropy-stacked.png") center / 100% 100% no-repeat;
+  clip-path: inset(79% 0 0);
+  pointer-events: none;
+}
+
+.site-footer-brand img { filter: brightness(1.25); }
+.site-footer-name {
+  width: min(15rem, 100%);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+}
+.site-nav .nav-links a[href="/entropy-compatible-hiring/"]::before { display: none; }
 
 .site-nav .nav-links {
   flex: 0 1 auto;

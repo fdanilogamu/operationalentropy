@@ -1,17 +1,20 @@
 # Site structure
 
-- `/` introduces Fletcher Galeano.
-- `/about/` explains Operational Entropy and links to frameworks and investigation methods.
-- `/insights/` lists publications.
+- `/` introduces Fletcher Galeano and points to the Index and its five pillars.
+- `/about/` covers operational forensics, the Index, and OEI history.
+- `/site-navigation/` preserves the guided routes and the exploration directory.
+- `/practitioner-development/` documents practitioner competencies and assessment
+  design. `/roles-required-for-application/` explains the two roles.
+- `/services/focused-operational-investigations/` groups the five methods.
+  The Operational Stack Review keeps its canonical and legacy URLs.
+- `/entropy-compatible-hiring/` documents the applied hiring framework and prototype.
+- `/resources/information-packet/` groups reference pages and links to the
+  methodology FAQ and supporting articles.
 - `/contact/` provides Fletcher’s email address.
-- `/services/focused-operational-investigations/operational-stack-review/` remains
-  the canonical URL for Operational Stack Review. The shorter legacy URL also
-  continues to forward to it.
 
-Retired HTML routes forward to relevant public pages using a static refresh
-and a fallback link. Keep these routes out of the sitemap. GitHub Pages skips
-repository-only material listed in `_config.yml`, including the former
-information packets and commercial PDFs.
+Retired commercial routes use a static refresh and a fallback link. Keep them
+out of the sitemap. GitHub Pages excludes repository-only materials via
+`_config.yml`, including the original PDFs.
 
-When adding a public page, use `section/page-name/index.html`, root-relative
-links, canonical and sharing metadata, and a sitemap entry.
+When adding a public page, use root-relative links, canonical and sharing
+metadata, and a sitemap entry.
