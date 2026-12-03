@@ -3,6 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html.home-reload body { position: fixed; inset: 0; overflow: hidden; }
+  </style>
+  <script>
+    if (!location.hash && performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+      history.scrollRestoration = 'manual';
+      document.documentElement.classList.add('home-reload');
+      window.addEventListener('pageshow', () => {
+        document.documentElement.classList.remove('home-reload');
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      }, { once: true });
+      window.addEventListener('pagehide', () => {
+        history.scrollRestoration = 'auto';
+      }, { once: true });
+    }
+  </script>
   <base href="/">
   <title>Fletcher Galeano | Operational Entropy</title>
   <meta name="description" content="Fletcher Galeano, production engineer. Independent work on operational systems, organizational design, knowledge systems, and technology ecosystems.">
@@ -50,7 +66,7 @@
       </div>
     </div>
     <div class="hero-visual homepage-hero-visual">
-      <img src="/images/homepage-operating-system-hero.webp" alt="A tabletop supported by a fragile network of planks, tape, and string">
+      <img src="/images/homepage-operating-system-hero.webp" alt="A tabletop supported by a fragile network of planks, tape, and string" width="1173" height="941" style="height: auto;">
     </div>
   </div>
   <section>
