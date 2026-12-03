@@ -1,28 +1,15 @@
-# OEI Institute website
+# Operational Entropy
 
-The public website for the OEI Institute, hosted with GitHub Pages. The
-Operational Entropy Index is the methodology governed by the Institute.
+Fletcher Galeano’s public site for operational engineering research, frameworks,
+and publications. It is hosted on GitHub Pages.
 
 ## Local preview
 
-Open `index.html` in a browser, or serve the repository with any static-file
-server.
+Run `python -m http.server 8000` from the repository root and open
+`http://localhost:8000/`. This serves the whole checkout for local development.
+GitHub Pages applies the exclusions in `_config.yml` when publishing.
 
-## Site structure
-
-- `index.html`: homepage
-- `about/`: Institute overview and Operational Entropy Index explanation
-- `contact/`, `pricing/`: contact and pricing pages
-- `services/`: service overview and focused-investigation offerings
-- `insights/`: OEI articles and pillar deep dives
-- `resources/`: information packet and downloadable material
-- `assessments/`: engagement-path assessment
-- `images/`: shared image assets
-- `styles.css`: shared site styling
-- `sitemap.xml`: public URL list for search engines
-
-See [SITE-STRUCTURE.md](SITE-STRUCTURE.md) for URL conventions and the detailed
-content hierarchy.
+See [SITE-STRUCTURE.md](SITE-STRUCTURE.md) for the public URLs.
 
 ## Adding a page
 
@@ -33,7 +20,7 @@ content hierarchy.
 
 ## Recording an identity change
 
-The unlisted dashboard at `/ops/propagation/` renders durable Markdown records
+The local dashboard at `/ops/propagation/` renders durable Markdown records
 from `data/identity-changes/` and uses `data/propagation-map.json` to show where
 project truths are represented.
 
@@ -56,7 +43,7 @@ project and every identity category affected by a decision. The dashboard uses
 downloads a dated Markdown draft with those surfaces ready as unchecked
 propagation targets. Complete the remaining fields, rename the draft if needed,
 place it in `data/identity-changes/`, and add its filename to `manifest.json`
-when publishing through GitHub Pages.
+when publishing the identity-change record to Git.
 
 To update the manifest, use either method:
 
@@ -90,6 +77,5 @@ the identity timeline, and never trigger the propagation matrix.
 
 ## Publishing
 
-GitHub Pages publishes this repository as a static site. The `.nojekyll` file
-is intentional: it prevents Jekyll processing because the site is plain
-HTML/CSS.
+GitHub Pages uses Jekyll to exclude repository-only material via `_config.yml`.
+The public pages remain plain HTML/CSS.

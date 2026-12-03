@@ -1,25 +1,17 @@
 # Site structure
 
-The public home page remains at `/`. Content pages use folder URLs so each page
-has a clean, durable path:
+- `/` introduces Fletcher Galeano.
+- `/about/` explains Operational Entropy and links to frameworks and investigation methods.
+- `/insights/` lists publications.
+- `/contact/` provides Fletcher’s email address.
+- `/services/focused-operational-investigations/operational-stack-review/` remains
+  the canonical URL for Operational Stack Review. The shorter legacy URL also
+  continues to forward to it.
 
-- `/about/`: OEI Institute overview and institutional entry point
-- `/about/operational-entropy-index/`: preserved Index explanation, linking to the existing `/insights/` educational journey
-- `/contact/` and `/pricing/`: contact and commercial pages
-- `/practitioner-development/`: training, certification assessment, authorization
-  pathways, and continuing methodology updates
-- `/roles-required-for-application/`: the Researcher and Analyst & Practitioner
-  roles, their separate responsibilities, and how they work together
-- `/services/`: the service overview; focused-investigation offerings live under
-  `/services/focused-operational-investigations/`
-- `/insights/`: explanatory articles and OEI pillar deep dives
-- `/resources/`: downloadable and reference material
-- `/assessments/`: interactive assessments
+Retired HTML routes forward to relevant public pages using a static refresh
+and a fallback link. Keep these routes out of the sitemap. GitHub Pages skips
+repository-only material listed in `_config.yml`, including the former
+information packets and commercial PDFs.
 
-Every moved page includes `<base href="/">`, so shared CSS, images, and PDFs
-resolve from the site root. Navigation uses the clean folder URLs directly;
-the repository root contains only the home page.
-
-When adding a new page, create `section/page-name/index.html`, add it to
-`sitemap.xml`, and use root-relative links (for example, `/contact/`) for new
-navigation.
+When adding a public page, use `section/page-name/index.html`, root-relative
+links, canonical and sharing metadata, and a sitemap entry.

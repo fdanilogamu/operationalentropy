@@ -18,5 +18,5 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-# Point to your 5-page sitemap
+# Public pages
 Sitemap: https://operationalentropy.com/sitemap.xml
