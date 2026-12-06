@@ -333,7 +333,7 @@ def build_services():
         bullet("<b>Operational Stack Review:</b> Evaluates the fit and interaction of tools, systems, and workarounds."),
         bullet("<b>Handoff Failure Analysis:</b> Traces where ownership, readiness, or context breaks during transfer."),
         h1("Entropy Compatible Hiring"),
-        p("ECH 1.0.0 for Windows x64 uses Methodology 2.0 for ten interview instruments and independent employee contribution mapping. It can be used independently of OEI services. See <link href='https://fletchergaleano.gumroad.com/l/ech' color='#39576b'>Gumroad for current pricing and purchase options</link>."),
+        p("ECH 1.0.0 for Windows x64 uses Methodology 2.0 for ten interview instruments and independent employee contribution mapping. It can be used independently of OEI services. One-time purchase: $950 USD for the current version or $1,450 USD with all future versions. <link href='https://fletchergaleano.gumroad.com/l/ech' color='#39576b'>Buy on Gumroad</link>."),
     ]
     doc_for(path, on_page=header_footer, author="OEI Institute").build(story)
     return path

@@ -60,7 +60,7 @@ def build():
         ),
         Spacer(1, 6),
         Paragraph("Operating boundaries", styles["PacketCardHead"]),
-        p("Participant windows run locally. Save reports before closing a case. Optional AI generation requires your OpenAI API key, with API costs billed separately. See <link href='https://fletchergaleano.gumroad.com/l/ech' color='#39576b'>Gumroad for current pricing and purchase options</link>.", "PacketSmall"),
+        p("Participant windows run locally. Save reports before closing a case. Optional AI generation requires your OpenAI API key, with API costs billed separately. One-time purchase: $950 USD for the current version or $1,450 USD with all future versions. <link href='https://fletchergaleano.gumroad.com/l/ech' color='#39576b'>Buy on Gumroad</link>.", "PacketSmall"),
     ]
     packet_doc_for(output, title="What is Entropy Compatible Hiring?").build(story)
     print(output)
