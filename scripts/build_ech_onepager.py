@@ -27,11 +27,11 @@ def build():
     story += packet_title(
         "What is Entropy Compatible Hiring?",
         "Structured tools for observing operational behavior in hiring and internal contribution mapping.",
-        "RESEARCH PROTOTYPE | VERSION 0.1.3 BETA",
+        "SOFTWARE 1.0.0 | METHODOLOGY 2.0",
     )
     story += [
         packet_callout(
-            "A Windows desktop research prototype",
+            "Windows x64 desktop software",
             "Entropy Compatible Hiring (ECH) uses ten OEI-derived, role-agnostic archetypes and structured interview instruments. It helps teams observe how candidates respond to the operational conditions of their company, and provides a distinct module for exploring potential contributions among existing employees.",
         ),
         Spacer(1, 5),
@@ -39,17 +39,17 @@ def build():
         packet_card_grid([[
             packet_card(
                 "Candidate hiring",
-                "Choose an archetype, add company context, review and approve an applied exercise, then record supporting, contrary, or insufficient behavioral evidence. The report provides evidence for human review during role-specific evaluation.",
+                "Select one of ten interview instruments. Review an included deterministic exercise or an optional AI-assisted draft. Use private facilitator guidance to document behavioral signals in a printable evidence report.",
             ),
             packet_card(
                 "Existing Employee Contribution Mapping",
-                "Employee reflection and manager observation remain separate. Their comparison highlights convergence, discrepancy, and missing evidence, then suggests an archetype for a bounded work exercise.",
+                "Compare independent employee and manager responses by archetype and opportunity. Discuss agreement, disagreement, and limited opportunity. Applied exercises are optional. Developmental reports omit aggregate scores and rankings.",
             ),
         ]], [3.67 * inch, 3.67 * inch]),
         Paragraph("What ECH is designed to support", styles["PacketSection"]),
         packet_card_grid([[
             packet_card("Structured instruments", "Ten archetype-specific interview instruments with applied exercises and observation guidance."),
-            packet_card("Evidence capture", "Record what was observed, what was contrary, and what remains insufficient."),
+            packet_card("Evidence capture", "Record Supporting, Contrary, Mixed, Insufficient, or Not Assessed for each signal."),
             packet_card("Reviewable reports", "Keep evidence and its context visible for human interpretation."),
         ]], [2.45 * inch, 2.45 * inch, 2.44 * inch]),
         Spacer(1, 5),
@@ -59,8 +59,8 @@ def build():
             background=colors.HexColor("#5b7a92"),
         ),
         Spacer(1, 6),
-        Paragraph("Prototype limitations", styles["PacketCardHead"]),
-        p("Session data clears when the application closes or a case concludes. AI-assisted exercise generation requires a user-supplied OpenAI API key. Participant views open in local windows. See the <link href='https://operationalentropy.com/entropy-compatible-hiring/' color='#39576b'>prototype and release notes</link>.", "PacketSmall"),
+        Paragraph("Operating boundaries", styles["PacketCardHead"]),
+        p("Participant windows run locally. Save reports before closing a case. Optional AI generation requires your OpenAI API key, with API costs billed separately. See <link href='https://fletchergaleano.gumroad.com/l/ech' color='#39576b'>Gumroad for current pricing and purchase options</link>.", "PacketSmall"),
     ]
     packet_doc_for(output, title="What is Entropy Compatible Hiring?").build(story)
     print(output)

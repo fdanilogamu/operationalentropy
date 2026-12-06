@@ -293,7 +293,7 @@ def build_about():
         ]], [3.67 * inch, 3.67 * inch]),
         Spacer(1, 7),
         Spacer(1, 6),
-        p("Focused investigations examine a bounded operating condition. Entropy Compatible Hiring is a separate research prototype for structured hiring exercises and contribution mapping.", "PacketSmall"),
+        p("Focused investigations examine a bounded operating condition. Entropy Compatible Hiring 1.0.0 is separate Windows x64 software for structured hiring and employee contribution mapping, powered by Methodology 2.0.", "PacketSmall"),
         Spacer(1, 6),
         p("References: <link href='https://operationalentropy.com/about/operational-entropy-index/' color='#39576b'>Operational Entropy Index</link> and <link href='https://operationalentropy.com/roles-required-for-application/' color='#39576b'>Researcher and Practitioner roles</link>.", "PacketBody"),
     ]
@@ -333,7 +333,7 @@ def build_services():
         bullet("<b>Operational Stack Review:</b> Evaluates the fit and interaction of tools, systems, and workarounds."),
         bullet("<b>Handoff Failure Analysis:</b> Traces where ownership, readiness, or context breaks during transfer."),
         h1("Entropy Compatible Hiring"),
-        p("ECH Version 0.1.3 BETA is separate Windows desktop software with ten role-agnostic interview instruments and an Existing Employee Contribution Mapping module. It can be used independently; a formal OEI engagement is not required. One-time purchase range: $950-$1,450 USD."),
+        p("ECH 1.0.0 for Windows x64 uses Methodology 2.0 for ten interview instruments and independent employee contribution mapping. It can be used independently of OEI services. See <link href='https://fletchergaleano.gumroad.com/l/ech' color='#39576b'>Gumroad for current pricing and purchase options</link>."),
     ]
     doc_for(path, on_page=header_footer, author="OEI Institute").build(story)
     return path
